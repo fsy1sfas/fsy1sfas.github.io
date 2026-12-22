@@ -22,8 +22,8 @@ const sections=[
  [1330,226,-256,1350,-22,-70],[1404,268,-230,1450,45,-40],[1500,337,-240,1550,78,-40]]
 ];
 const cos=Math.cos,sin=Math.sin;
-const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-let t=0,mode=0,point=[0,0],target=[0,0],play=true,visible=true,paused=reduced.matches,frame=0,stamp=0,limit=30;
+// Every page load starts in motion. Only the local playback control pauses the ribbon.
+let t=0,mode=0,point=[0,0],target=[0,0],play=true,visible=true,paused=false,frame=0,stamp=0,limit=30;
 const button=document.querySelector('#motion');
 let viewW,viewH,width,height,xoffset,yoffset;
 function view(){
@@ -311,7 +311,7 @@ function tick(now){
  if(!visible||!play||document.hidden||hiddenByDialog||lost)return;
  const delta=stamp?Math.min((now-stamp)/1000,.09):1/limit;
  if(!stamp||now-stamp>=1000/limit-1){
-  stamp=now;t+=delta;
+  stamp=now;t+=delta*1.16;
   for(let i=0;i<2;i++)point[i]+=(target[i]-point[i])*(1-Math.exp(-delta*3.6));
   mode+=(Number(isNight())-mode)*Math.min(1,delta*9);render.draw(t);
  }
@@ -335,7 +335,6 @@ if(window.ResizeObserver)new ResizeObserver(resize).observe(sky.querySelector('.
 else window.addEventListener('resize',resize);
 if(window.IntersectionObserver)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;update()}).observe(node);
 document.addEventListener('visibilitychange',update);
-reduced.addEventListener?.('change',()=>{paused=reduced.matches;update()});
 const dialog=document.querySelector('dialog');
 new MutationObserver(()=>{hiddenByDialog=dialog.open;update()}).observe(dialog,{attributeFilter:['open']});
 hiddenByDialog=dialog.open;
