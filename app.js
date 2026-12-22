@@ -50,7 +50,7 @@ function present(d){
   '<details><summary>文件校验 · SHA-256</summary>'+d.assets.map(a=>'<p class="minor">'+a.name+'</p><code>'+a.sha+'</code><button class="copy">'+ic('copy')+'复制校验值</button>').join('')+'</details>';
 }
 function renderAbout(){
- content.innerHTML='<div class="about-art"></div><h2 id="modal-title">你好，我是有座吗ovo</h2><p>我喜欢写小工具，还会把写代码时遇到的问题做成视频。录屏时镜头怎么跟着鼠标走？角色走路为什么会一跳一跳？这些问题，后来都变成了这里的作品。</p><p>软件下载和版本记录放在 GitHub，演示和实验放在 B 站。如果发现问题，欢迎在对应项目的 Issues 里告诉我。</p><div class="links">'+link('https://github.com/fsy1sfas','GitHub 主页','gh')+link('https://space.bilibili.com/1155663824','哔哩哔哩','bili')+'</div><div class="notice">还有个小实验：小狗不在了，它还会去车站吗？<div class="links">'+link('https://www.bilibili.com/video/BV1bTUfzpEfM/','去看《雨巷站》')+'</div></div>'
+ content.innerHTML='<div class="about-art"></div><h2 id="modal-title">你好，我是白榆Mochi</h2><p>我喜欢写小工具，还会把写代码时遇到的问题做成视频。录屏时镜头怎么跟着鼠标走？角色走路为什么会一跳一跳？这些问题，后来都变成了这里的作品。</p><p>软件下载和版本记录放在 GitHub，演示和实验放在 B 站。如果发现问题，欢迎在对应项目的 Issues 里告诉我。</p><div class="links">'+link('https://github.com/fsy1sfas','GitHub 主页','gh')+link('https://space.bilibili.com/1155663824','哔哩哔哩','bili')+'</div><div class="notice">还有个小实验：小狗不在了，它还会去车站吗？<div class="links">'+link('https://www.bilibili.com/video/BV1bTUfzpEfM/','去看《雨巷站》')+'</div></div>'
 }
 function dismiss(){
  if(!modal.open)return;
