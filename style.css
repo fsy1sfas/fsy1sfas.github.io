@@ -29,7 +29,7 @@ h1 b{font-weight:800;letter-spacing:-.05em;margin-left:.04em;color:#087d78}
 .btn{padding:13px 21px;border-radius:12px;color:white;background:var(--teal);box-shadow:0 3px 0 #015e58}
 .btn:hover{background:var(--deep);transform:translateY(-1px)}.btn:active{box-shadow:none;transform:translateY(2px)}
 .btn .i{stroke-width:2.2}.quiet{padding:10px 3px;gap:5px}
-.library{padding:44px 0 54px}.section-head,.toolbar,.title,.meta,.section-head{gap:16px}
+.library{padding:44px 0 54px}.section-head,.toolbar,.title,.meta{justify-content:space-between}.section-head{gap:16px}
 h2{font-size:28px;letter-spacing:-.04em;gap:11px} .ico-sprout{width:33px;height:33px}
 .search{width:242px;max-width:48%;gap:9px;border-radius:11px;border:1px solid #dbe3e5;background:#fff;padding:0 11px 0 14px;color:#657986;height:42px}
 .search input{font-size:14px;height:100%;min-width:0;width:100%;outline:none;color:var(--ink)}
