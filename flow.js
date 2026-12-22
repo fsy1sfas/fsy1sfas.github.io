@@ -323,9 +323,10 @@ function update(){
  if(visible&&play&&!document.hidden&&!hiddenByDialog)frame=requestAnimationFrame(tick);
  else if(!play&&!lost){mode=Number(isNight());render.draw(t)}
  button.hidden=lost;
- button.classList.toggle('still',paused);
+ const text=paused?'播放动效':'暂停动效';
+ if(button.textContent!==text)button.textContent=text;
  button.title=paused?'播放背景动画':'暂停背景动画';
- button.setAttribute('aria-label',button.title);
+ button.setAttribute('aria-label',text+'（首页背景）');
 }
 function resize(){if(lost)return;render.size();render.draw(t)}
 mode=Number(isNight());

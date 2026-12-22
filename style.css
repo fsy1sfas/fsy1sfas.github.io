@@ -205,11 +205,6 @@ dialog[data-page=light]{width:min(92vw,480px)}
 .sky.liquid .river{opacity:1}
 .sky.liquid .day{background:radial-gradient(ellipse 54% 38% at 12% 88%,#cacedf77,transparent),radial-gradient(ellipse 48% 74% at 89% 20%,#a4cafd,transparent),radial-gradient(ellipse 44% 19% at 74% 84%,#95b9ef,transparent),linear-gradient(110deg,#e7f2ff,#c2dcff)}
 .sky.liquid .night{background:radial-gradient(ellipse 48% 35% at 77% 68%,#191e6a,transparent),radial-gradient(ellipse 39% 34% at 98% 23%,#101c4c,transparent),linear-gradient(120deg,#020419,#040924)}
-.controls .motion{margin-right:-11px}.motion .i{width:19px;height:19px}
-.motion .ico-play,.motion.still .bars{display:none}.motion.still .ico-play{display:block}
-@media(max-width:1000px){.controls .motion{margin-right:-9px}}
-@media(max-width:760px){.controls .motion{margin-right:0}}
-@media(max-width:365px){.controls .github{display:none}.mobilemenu{width:184px}}
 @media(max-width:620px){.sky .river{mask-image:linear-gradient(180deg,#000 0%,#000 57%,#000b 73%,transparent 100%)}}
 @media(min-width:1680px){.intro h1{font-size:min(5vw,99px)}}
 @media(prefers-reduced-motion:reduce){.board .blink{outline:2px solid #fdbb42}}
@@ -222,7 +217,9 @@ dialog[data-page=light]{width:min(92vw,480px)}
 @media only screen and (max-width:1000px){.bar .brand{letter-spacing:-.65px}}
 @media(min-width:621px) and (max-width:680px){.intro h1{font-size:47px}}
 @media(prefers-contrast:more){.bar,.work,.segment{background-color:var(--body)}}
-@media(prefers-reduced-motion:no-preference){.motion .i{transition:transform .2s var(--ease)}.motion:hover .i{transform:scale(1.08)}}
 @media(forced-colors:active){.river{display:none}}
 @media(max-width:620px){.sky.liquid:after{content:"";position:absolute;inset:0 0 auto;height:clamp(496px,98vw,610px);background:radial-gradient(ellipse 73% 37% at 14% 25%,#e2efffce 25%,#e2efff5c 68%,transparent 96%),radial-gradient(ellipse 34% 12% at 10% 78%,#e0edffb8 21%,transparent 99%);pointer-events:none}
 [data-mode=dark] .sky.liquid:after{background:radial-gradient(ellipse 74% 36% at 13% 26%,#03061eaa 28%,#03061e66 73%,transparent 96%),radial-gradient(ellipse 34% 11% at 12% 77%,#040d2eab 20%,transparent 99%)}}
+footer #motion{min-height:40px;white-space:nowrap;color:inherit;font:inherit}
+footer #motion:hover{color:var(--blue)}
+@media(max-width:485px){footer.wrap{flex-direction:column-reverse;gap:10px;padding-block:14px 28px}footer.wrap div{width:100%;justify-content:space-between;gap:6px}footer.wrap>span{opacity:.8}}
