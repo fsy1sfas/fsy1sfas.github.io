@@ -1,81 +1,111 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-mode="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fffdf6">
-<title>白榆Mochi · 个人作品站</title>
-<meta name="description" content="白榆Mochi 的免费作品集。下载 DogSC Windows、PrismCpp 和帧前，在浏览器里转动 GlobeFlow 地球仪、用 FrameMint 对齐动画帧，或玩一局点亮灯塔。">
-<meta property="og:title" content="白榆Mochi · 个人作品站">
-<meta property="og:description" content="Windows 软件、小游戏和在线工具，免费使用。">
-<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#e4effc">
+<meta name="description" content="白榆Mochi 的作品集。免费下载 DogSC Windows、PrismCpp 和帧前，在线打开 GlobeFlow、FrameMint 和解谜游戏《点亮灯塔》。">
 <link rel="canonical" href="https://fsy1sfas.github.io/">
+<meta property="og:title" content="白榆Mochi · 个人作品集">
+<meta property="og:description" content="用 AI 做软件，也做游戏。Windows 软件、在线工具和小游戏，免费使用。">
 <meta property="og:url" content="https://fsy1sfas.github.io/">
-<meta property="og:image" content="https://fsy1sfas.github.io/assets/harbor.webp">
-<link rel="icon" type="image/svg+xml" href="assets/ovo.svg">
-<link rel="preload" href="assets/harbor.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=911ae8c65b">
-<script src="catalog.js?v=cc3f08ab3f" defer></script>
-<script src="light.js?v=83310992d2" defer></script>
-<script src="app.js?v=6a818307c7" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fsy1sfas.github.io/assets/day.webp">
+<title>白榆Mochi · 个人作品集</title>
+<link rel="icon" href="assets/mark.svg">
+<link href="style.css?v=01d5abe4c36e" rel="stylesheet">
+<script defer src="catalog.js?v=cc3f08ab3fdf"></script><script defer src="light.js?v=83310992d2eb"></script><script defer src="app.js?v=2b5081cabd5d"></script><script defer src="flow.js?v=743523bef3b5"></script>
 </head>
-<body id="top">
-<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5 5"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-all" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol><symbol id="i-soft" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="14" rx="2"/><path d="M12 18v3m-4 0h8"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M7 6h10c3 0 4 4 5 10 .6 4-2.5 5-5 2l-2-2H9l-2 2c-2.5 3-5.6 2-5-2 1-6 2-10 5-10Z"/><path d="M6 11h4m-2-2v4m7-1h.1m2.7-2h.1"/></symbol><symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></symbol><symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol><symbol id="i-gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .75A11.45 11.45 0 0 0 8.38 23.06c.57.1.78-.25.78-.55v-2c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.73-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.26.45-2.29 1.18-3.09-.12-.3-.51-1.46.12-3.05 0 0 .97-.31 3.15 1.18a11 11 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.75.12 3.05a4.4 4.4 0 0 1 1.18 3.09c0 4.41-2.68 5.38-5.24 5.67.42.36.78 1.05.78 2.13v3.01c0 .3.2.66.79.55A11.45 11.45 0 0 0 12 .75Z"/></symbol><symbol id="i-bili" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="4"/><path d="m7 2 4 4m6-4-4 4M8 12v3m8-3v3" stroke-width="2.5"/></symbol><symbol id="i-sprout" viewBox="0 0 24 24"><path fill="#147361" stroke="none" d="M1 6h8v2h3v3h1V6h2V4h3V2h6v6h-2v3h-3v2h-5v8h-3v-6H6v-2H3v-3H1Z"/><path fill="#53c989" stroke="none" d="M15 7h3V5h4v3h-3v2h-4zM3 8h5v2h2v2H6v-2H3z"/><path stroke="none" fill="#ffbb35" d="M6 2h2v2H6zM19 16h3v3h-3zM3 17h2v2H3z"/></symbol></svg>
-<a class="skip" href="#free">跳到免费作品</a>
-<header class="top"><div class="wrap topbar">
-<a class="brand" href="#top" aria-label="白榆Mochi 首页"><img src="assets/ovo.svg" width="40" height="40" alt=""><span>白榆<b>Mochi</b></span></a>
-<nav aria-label="主导航" id="nav">
-<a href="#free" class="current">免费分区</a>
-<a href="#light">点亮灯塔 <svg class="i ico-game" aria-hidden="true"><use href="#i-game"/></svg></a>
+<body id="home">
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol><symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5 5"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="i-all" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol><symbol id="i-soft" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="14" rx="2"/><path d="M12 18v3m-4 0h8"/></symbol><symbol id="i-game" viewBox="0 0 24 24"><path d="M7 6h10c3 0 4 4 5 10 .6 4-2.5 5-5 2l-2-2H9l-2 2c-2.5 3-5.6 2-5-2 1-6 2-10 5-10Z"/><path d="M6 11h4m-2-2v4m7-1h.1m2.7-2h.1"/></symbol><symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol><symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 15v5h16v-5"/></symbol><symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></symbol><symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol><symbol id="i-gh" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .75A11.45 11.45 0 0 0 8.38 23.06c.57.1.78-.25.78-.55v-2c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.73-1.53-2.55-.29-5.23-1.27-5.23-5.67 0-1.26.45-2.29 1.18-3.09-.12-.3-.51-1.46.12-3.05 0 0 .97-.31 3.15 1.18a11 11 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.75.12 3.05a4.4 4.4 0 0 1 1.18 3.09c0 4.41-2.68 5.38-5.24 5.67.42.36.78 1.05.78 2.13v3.01c0 .3.2.66.79.55A11.45 11.45 0 0 0 12 .75Z"/></symbol><symbol id="i-bili" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="15" rx="4"/><path d="m7 2 4 4m6-4-4 4M8 12v3m8-3v3" stroke-width="2.5"/></symbol><symbol id="i-sprout" viewBox="0 0 24 24"><path fill="#147361" stroke="none" d="M1 6h8v2h3v3h1V6h2V4h3V2h6v6h-2v3h-3v2h-5v8h-3v-6H6v-2H3v-3H1Z"/><path fill="#53c989" stroke="none" d="M15 7h3V5h4v3h-3v2h-4zM3 8h5v2h2v2H6v-2H3z"/><path stroke="none" fill="#ffbb35" d="M6 2h2v2H6zM19 16h3v3h-3zM3 17h2v2H3z"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.1"/><path d="M12 1v2.4m0 17.2V23M1 12h2.4m17.2 0H23M4.2 4.2l1.7 1.7m12.2 12.2 1.7 1.7M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 4.6c0-1.1 1.1-1.7 2-1.1l12 7.4c.9.5.9 1.7 0 2.2L8 20.5c-.9.6-2 0-2-1.1z"/></symbol><symbol id="i-video" viewBox="0 0 24 24"><rect x="2.5" y="5" width="13.5" height="14" rx="3.5"/><path d="m16 10 5.5-3.1v10.2L16 14"/></symbol><symbol id="i-win" viewBox="0 0 24 24"><path d="M2 4.1 10 3v8H2zm9.5-1.3L22 1.4V11H11.5zM2 13h8v8l-8-1zm9.5 0H22v9.6l-10.5-1.4z" stroke="none" fill="currentColor"/></symbol></svg>
+<a href="#works" class="skip">跳到作品</a>
+<div class="sky" aria-hidden="true"><div class="wash"></div><div class="day"></div><div class="night"></div></div>
+<header class="mast wrap">
+<div class="bar glass lens">
+<a class="brand" href="#home" aria-label="白榆Mochi 首页"><img src="assets/mark.svg" alt="" width="40" height="36"><span>白榆Mochi</span></a>
+<nav class="nav" aria-label="主导航">
+<a href="#home" class="active" aria-current="page">首页</a>
+<a href="#works">作品集</a>
 <a href="#about">关于我</a>
 </nav>
-<div class="right">
-
-<a href="https://space.bilibili.com/1155663824" target="_blank" rel="noopener noreferrer" class="social" aria-label="哔哩哔哩主页" title="哔哩哔哩"><svg class="i ico-bili" aria-hidden="true"><use href="#i-bili"/></svg> 哔哩哔哩</a>
-<i></i><a class="profile" href="https://github.com/fsy1sfas" target="_blank" rel="noopener noreferrer"><svg class="i ico-gh" aria-hidden="true"><use href="#i-gh"/></svg> GitHub <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a>
-<button class="menu" aria-expanded="false" aria-label="展开导航" aria-controls="nav"><svg class="i ico-menu" aria-hidden="true"><use href="#i-menu"/></svg></button>
+<div class="controls">
+<a class="github" title="GitHub 主页" aria-label="GitHub 主页" target="_blank" href="https://github.com/fsy1sfas" rel="noopener noreferrer"><svg class="i ico-gh" aria-hidden="true"><use href="#i-gh"/></svg><span>GitHub</span></a>
+<i class="rule"></i><button type="button" class="round motion" id="motion" hidden aria-label="暂停背景动画" title="暂停背景动画"><svg class="i bars" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="4" width="4.4" height="16" rx="2.1" fill="currentColor" stroke="none"/><rect x="14.1" y="4" width="4.4" height="16" rx="2.1" fill="currentColor" stroke="none"/></svg><svg class="i ico-play" aria-hidden="true"><use href="#i-play"/></svg></button><button class="round theme" aria-label="切换到深色模式" title="切换到深色模式"><svg class="i ico-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i ico-sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+<button class="round more" aria-label="展开导航" aria-expanded="false"><svg class="i ico-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i ico-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
 </div>
-</div></header>
+<div class="mobilemenu glass" hidden><a href="#home">首页</a><a href="#works">作品集</a><a href="#about">关于我</a><a href="https://space.bilibili.com/1155663824" target="_blank" rel="noopener noreferrer">哔哩哔哩 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+</header>
 <main>
-<section class="hero">
-<div class="wrap"><div class="intro">
-<h1>你好，我是<span>白榆<b>Mochi</b><svg viewBox="0 0 270 15" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12Q115 -1 265 7" fill="none" stroke="#ffc24a" stroke-width="7" stroke-linecap="round"/></svg></span></h1>
-<p>我在这里分享自己做的软件、小游戏和在线工具。<br>随便逛逛，喜欢的就带走吧。</p>
-<div class="hero-links"><a class="btn" href="#free">浏览作品 <svg class="i ico-down" aria-hidden="true"><use href="#i-down"/></svg></a><a class="quiet" href="#about">关于我 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a></div>
-</div></div></section>
-<section class="library wrap" id="free" aria-labelledby="free-title">
-<div class="section-head"><h2 id="free-title"><svg class="i ico-sprout" aria-hidden="true"><use href="#i-sprout"/></svg> 免费分区</h2>
-<label class="search"><svg class="i ico-search" aria-hidden="true"><use href="#i-search"/></svg><input type="search" placeholder="搜索作品…" aria-label="搜索作品" autocomplete="off" maxlength="80" spellcheck="false"><kbd>/</kbd></label></div>
-<div class="toolbar"><div class="filters" role="group" aria-label="按类型筛选"><button type="button" class="filter" data-filter="all" aria-pressed="true"><svg class="i ico-all" aria-hidden="true"><use href="#i-all"/></svg>全部</button><button type="button" class="filter" data-filter="soft" aria-pressed="false"><svg class="i ico-soft" aria-hidden="true"><use href="#i-soft"/></svg>软件作品</button><button type="button" class="filter" data-filter="game" aria-pressed="false"><svg class="i ico-game" aria-hidden="true"><use href="#i-game"/></svg>游戏作品</button><button type="button" class="filter" data-filter="web" aria-pressed="false"><svg class="i ico-web" aria-hidden="true"><use href="#i-web"/></svg>在线工具</button></div>
-<span class="count" role="status" aria-live="polite">共 6 个作品</span></div>
-<div class="grid"><article class="work" data-id="dogsc" data-cat="soft" data-also="" data-search="DogSC Windows 录完屏再调整镜头，让画面跟着鼠标走。支持剪辑、字幕和 MP4 导出。 Windows 自动运镜录屏">
-<a class="product" href="#dogsc" aria-label="DogSC Windows，查看详情"><div class="art a0"></div>
-<div class="details"><div class="title"><h3>DogSC Windows</h3><span>Beta 2</span></div><p>录完屏再调整镜头，让画面跟着鼠标走。支持剪辑、字幕和 MP4 导出。</p></div></a>
-<div class="meta"><span><svg class="i ico-soft" aria-hidden="true"><use href="#i-soft"/></svg>Windows</span><a href="https://github.com/fsy1sfas/DogSC-Windows/releases/download/windows-0.1.0-beta.2/DogSC-Windows-0.1.0-beta.2-x64.zip" class="use" target="_blank" rel="noopener noreferrer">免费下载<svg class="i ico-dl" aria-hidden="true"><use href="#i-dl"/></svg></a></div></article><article class="work" data-id="prismcpp" data-cat="soft" data-also="" data-search="PrismCpp 写下第一段 C++，按 F5 编译运行。点击报错信息就能跳回出错的那一行。 Windows C++ 练习编辑器">
-<a class="product" href="#prismcpp" aria-label="PrismCpp，查看详情"><div class="art a1"></div>
-<div class="details"><div class="title"><h3>PrismCpp</h3><span>v1.1.2</span></div><p>写下第一段 C++，按 F5 编译运行。点击报错信息就能跳回出错的那一行。</p></div></a>
-<div class="meta"><span><svg class="i ico-soft" aria-hidden="true"><use href="#i-soft"/></svg>Windows</span><a href="https://github.com/fsy1sfas/PrismCpp/releases/download/v1.1.2/PrismCpp-Setup-1.1.2-win-x64.exe" class="use" target="_blank" rel="noopener noreferrer">免费下载<svg class="i ico-dl" aria-hidden="true"><use href="#i-dl"/></svg></a></div></article><article class="work" data-id="globe" data-cat="web" data-also="soft" data-search="GlobeFlow 转动地球，用地名或经纬度飞到目的地。试试从北京飞到东京。 网页 · Windows 三维地球仪">
-<a class="product" href="#globe" aria-label="GlobeFlow，查看详情"><div class="art a2"></div>
-<div class="details"><div class="title"><h3>GlobeFlow</h3><span>v1.0.0</span></div><p>转动地球，用地名或经纬度飞到目的地。试试从北京飞到东京。</p></div></a>
-<div class="meta"><span><svg class="i ico-web" aria-hidden="true"><use href="#i-web"/></svg>网页 · Windows</span><a href="https://fsy1sfas.github.io/GlobeFlow/" class="use" target="_blank" rel="noopener noreferrer">在线使用<svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a></div></article><article class="work" data-id="mint" data-cat="web" data-also="" data-search="FrameMint 把角色每一帧的脚底对齐。也能切分精灵图、拼图和拆解 GIF。 网页 动画帧对齐">
-<a class="product" href="#mint" aria-label="FrameMint，查看详情"><div class="art a3"></div>
-<div class="details"><div class="title"><h3>FrameMint</h3><span>v1.2.0</span></div><p>把角色每一帧的脚底对齐。也能切分精灵图、拼图和拆解 GIF。</p></div></a>
-<div class="meta"><span><svg class="i ico-web" aria-hidden="true"><use href="#i-web"/></svg>网页</span><a href="https://fsy1sfas.github.io/FrameMint/" class="use" target="_blank" rel="noopener noreferrer">在线使用<svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a></div></article><article class="work" data-id="frameprep" data-cat="soft" data-also="" data-search="帧前 FramePrep 保留浏览器里的游戏攻略，整理闲置应用的内存，观察接下来 30 秒的变化。 Windows 内存整理助手">
-<a class="product" href="#frameprep" aria-label="帧前 FramePrep，查看详情"><div class="art a4"></div>
-<div class="details"><div class="title"><h3>帧前 FramePrep</h3><span>v0.1.0</span></div><p>保留浏览器里的游戏攻略，整理闲置应用的内存，观察接下来 30 秒的变化。</p></div></a>
-<div class="meta"><span><svg class="i ico-soft" aria-hidden="true"><use href="#i-soft"/></svg>Windows</span><a href="https://github.com/fsy1sfas/FramePrep/releases/download/v0.1.0/FramePrep-Setup-x64.msi" class="use" target="_blank" rel="noopener noreferrer">免费下载<svg class="i ico-dl" aria-hidden="true"><use href="#i-dl"/></svg></a></div></article><article class="work" data-id="light" data-cat="game" data-also="" data-search="点亮灯塔 转动海岛上的线路，把每一盏灯接上电。小心，越往后岔路越多。 网页游戏 接线解谜">
-<a class="product" href="#light" aria-label="点亮灯塔，开始游戏"><div class="art a5"></div>
-<div class="details"><div class="title"><h3>点亮灯塔</h3><span>6 关</span></div><p>转动海岛上的线路，把每一盏灯接上电。小心，越往后岔路越多。</p></div></a>
-<div class="meta"><span><svg class="i ico-game" aria-hidden="true"><use href="#i-game"/></svg>网页游戏</span><a class="use" href="#light">开始游戏<svg class="i ico-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a></div></article></div>
-<div class="empty" hidden><img src="assets/ovo.svg" alt="" width="52" height="52"><h3>没有找到匹配的作品</h3><p>换个关键词，或者看看全部作品。</p><button class="btn" id="clear">显示全部</button></div>
-<noscript>浏览器未开启 JavaScript。软件和网页链接可以直接访问，筛选和游戏需要开启 JavaScript。</noscript>
+<section class="intro wrap" aria-labelledby="title">
+<div class="copyblock">
+<h1 id="title">白榆<b>Mochi</b><i class="orb"></i></h1>
+<p>用 AI 做软件，也做游戏。</p>
+<div class="hero-actions">
+<a class="cta primary" href="#works">浏览作品 <svg class="i ico-down" aria-hidden="true"><use href="#i-down"/></svg></a>
+<a class="cta glass lens" href="https://space.bilibili.com/1155663824" target="_blank" rel="noopener noreferrer"><svg class="i ico-bili" aria-hidden="true"><use href="#i-bili"/></svg> 哔哩哔哩 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a>
+</div>
+</div>
+</section>
+<section id="works" class="wrap library" aria-labelledby="works-heading">
+<div class="library-head">
+<h2 id="works-heading">作品集<sup class="count" aria-live="polite">06</sup></h2>
+<div class="tools">
+<div class="segment glass lens" role="group" aria-label="按类型筛选">
+<span class="slider" aria-hidden="true"></span>
+<button data-filter="all" aria-pressed="true">全部</button>
+<button data-filter="soft" aria-pressed="false">桌面软件</button>
+<button data-filter="web" aria-pressed="false">在线工具</button>
+<button data-filter="game" aria-pressed="false">小游戏</button>
+</div>
+<div class="search glass"><button id="find" title="搜索作品（/）" aria-label="搜索作品" aria-expanded="false"><svg class="i ico-search" aria-hidden="true"><use href="#i-search"/></svg></button><label hidden><input type="search" maxlength="64" placeholder="搜索作品" autocomplete="off" aria-label="搜索作品名称或功能"></label><button aria-label="关闭搜索" id="cancel" hidden><svg class="i ico-close" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+</div></div>
+<div class="grid"><article class="work glass hoverglass" data-id="dogsc" data-cat="soft" data-also="" data-search="DogSC Windows Windows 录完屏再调整镜头，让画面跟着鼠标走。支持剪辑、字幕和 MP4 导出。 自动运镜录屏 先录下操作，再让镜头跟着每一次点击移动。">
+ <a href="#dogsc" class="product" aria-label="DogSC Windows，查看详情">
+  <div class="project-top"><span class="appicon dogsc" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="11" y="18" width="30" height="28" rx="8" fill="white"/><path d="M44 26l8-5a2 2 0 0 1 3 2v18a2 2 0 0 1-3 2l-8-5Z" fill="white"/><circle cx="26" cy="32" r="7.4" fill="#ef475c"/><circle cx="26" cy="32" r="4.4" fill="#ff7280"/></svg></span><div class="identity"><h3>DogSC Windows</h3><span>自动运镜录屏</span></div><div class="forward"><svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></div></div>
+  <div class="screen screen-dogsc"><img draggable="false" src="assets/editor.webp" alt="DogSC Windows 界面"></div>
+ </a>
+ <div class="bottom"><span>Windows<i></i>Beta 2</span><a class="open" href="https://github.com/fsy1sfas/DogSC-Windows/releases/download/windows-0.1.0-beta.2/DogSC-Windows-0.1.0-beta.2-x64.zip" target="_blank" rel="noopener noreferrer">免费下载 <svg class="i ico-dl" aria-hidden="true"><use href="#i-dl"/></svg></a></div>
+ </article>
+<article class="work glass hoverglass" data-id="prismcpp" data-cat="soft" data-also="" data-search="PrismCpp Windows 写下第一段 C++，按 F5 编译运行。点击报错信息就能跳回出错的那一行。 C++ 代码编辑器 在同一扇窗口里，写下、运行和调试 C++。">
+ <a href="#prismcpp" class="product" aria-label="PrismCpp，查看详情">
+  <div class="project-top"><span class="appicon prismcpp" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M15 20l13 12-13 12" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.7" fill="none"/><path d="M33 44h15" stroke="#a5e8ff" stroke-linecap="round" stroke-width="5.2"/></svg></span><div class="identity"><h3>PrismCpp</h3><span>C++ 代码编辑器</span></div><div class="forward"><svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></div></div>
+  <div class="screen screen-prismcpp"><img draggable="false" src="assets/cpp.webp" alt="PrismCpp 界面"></div>
+ </a>
+ <div class="bottom"><span>Windows<i></i>v1.1.2</span><a class="open" href="https://github.com/fsy1sfas/PrismCpp/releases/download/v1.1.2/PrismCpp-Setup-1.1.2-win-x64.exe" target="_blank" rel="noopener noreferrer">免费下载 <svg class="i ico-dl" aria-hidden="true"><use href="#i-dl"/></svg></a></div>
+ </article>
+<article class="work glass hoverglass" data-id="globe" data-cat="web" data-also="soft" data-search="GlobeFlow 网页 · Windows 转动地球，用地名或经纬度飞到目的地。试试从北京飞到东京。 交互式三维地球仪 旋转、缩放，或用一个地名飞往目的地。">
+ <a href="#globe" class="product" aria-label="GlobeFlow，查看详情">
+  <div class="project-top"><span class="appicon globe" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="21" fill="#ecffff" fill-opacity=".12" stroke-width="2.6" stroke="white"/><g fill="none" stroke="#fafeff" stroke-width="2.4"><ellipse cx="32" cy="32" rx="10.7" ry="21"/><path d="M11 32h42M15 20q17 7 34 0M15 44q17-7 34 0"/></g></svg></span><div class="identity"><h3>GlobeFlow</h3><span>交互式三维地球仪</span></div><div class="forward"><svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></div></div>
+  <div class="screen screen-globe"><img draggable="false" src="assets/globe.webp" alt="GlobeFlow 界面"></div>
+ </a>
+ <div class="bottom"><span>网页 · Windows<i></i>v1.0.0</span><a class="open" href="https://fsy1sfas.github.io/GlobeFlow/" target="_blank" rel="noopener noreferrer">在线使用 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+ </article>
+<article class="work glass hoverglass" data-id="mint" data-cat="web" data-also="" data-search="FrameMint 网页 把角色每一帧的脚底对齐。也能切分精灵图、拼图和拆解 GIF。 动画帧对齐与切片 对齐角色的每一步，也能切分精灵图和 GIF。">
+ <a href="#mint" class="product" aria-label="FrameMint，查看详情">
+  <div class="project-top"><span class="appicon mint" aria-hidden="true"><svg viewBox="0 0 64 64"><rect x="11" y="20" width="24" height="28" rx="6" fill="#e0fffd" fill-opacity=".4" stroke="#f7ffff" stroke-width="2"/><rect x="21" y="16" width="25" height="29" rx="6" fill="#c4fff4" fill-opacity=".6" stroke="#f7ffff" stroke-width="2"/><rect x="29" y="12" width="24" height="29" rx="5" fill="#fff"/><path d="M37 20l10 6-10 7z" fill="#04af9d"/></svg></span><div class="identity"><h3>FrameMint</h3><span>动画帧对齐与切片</span></div><div class="forward"><svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></div></div>
+  <div class="screen screen-mint"><img draggable="false" src="assets/sprites.webp" alt="FrameMint 界面"></div>
+ </a>
+ <div class="bottom"><span>网页<i></i>v1.2.0</span><a class="open" href="https://fsy1sfas.github.io/FrameMint/" target="_blank" rel="noopener noreferrer">在线使用 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+ </article>
+<article class="work glass hoverglass" data-id="frameprep" data-cat="soft" data-also="" data-search="帧前 FramePrep Windows 保留浏览器里的游戏攻略，整理闲置应用的内存，观察接下来 30 秒的变化。 Windows 内存助手 整理闲置应用，观察 30 秒内的内存变化。">
+ <a href="#frameprep" class="product" aria-label="帧前 FramePrep，查看详情">
+  <div class="project-top"><span class="appicon frameprep" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M11 35h9l6-16 10 28 6-18 4 6h7" stroke="white" fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="identity"><h3>帧前 FramePrep</h3><span>Windows 内存助手</span></div><div class="forward"><svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></div></div>
+  <div class="screen screen-frameprep"><img draggable="false" src="assets/memory.webp" alt="帧前 FramePrep 界面"></div>
+ </a>
+ <div class="bottom"><span>Windows<i></i>v0.1.0</span><a class="open" href="https://github.com/fsy1sfas/FramePrep/releases/download/v0.1.0/FramePrep-Setup-x64.msi" target="_blank" rel="noopener noreferrer">免费下载 <svg class="i ico-dl" aria-hidden="true"><use href="#i-dl"/></svg></a></div>
+ </article>
+<article class="work glass hoverglass" data-id="light" data-cat="game" data-also="" data-search="点亮灯塔 网页游戏 转动海岛上的线路，把每一盏灯接上电。小心，越往后岔路越多。 休闲解谜游戏 旋转线路，接通海岛上最后一盏灯。">
+ <a href="#light" class="product" aria-label="点亮灯塔，打开游戏">
+  <div class="project-top"><span class="appicon light" aria-hidden="true"><svg viewBox="0 0 64 64"><path fill="white" d="M27 29h10l5 22H22zm-3-10 8-8 8 8zM26 21h12v6H26z"/><path d="M21 25 7 30v-9zm22 0 14-4v9z" fill="#fff3b0"/><path d="m25 37 13-5 1 6-15 5z" fill="#f38133"/></svg></span><div class="identity"><h3>点亮灯塔</h3><span>休闲解谜游戏</span></div><div class="forward"><svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></div></div>
+  <div class="screen screen-light"><img draggable="false" src="assets/coast.svg" alt="点亮灯塔 界面"></div>
+ </a>
+ <div class="bottom"><span>网页游戏<i></i>6 关</span><a class="open" href="#light">开始游戏 <svg class="i ico-play" aria-hidden="true"><use href="#i-play"/></svg></a></div>
+ </article></div>
+<div class="empty" hidden><h3>没有匹配的作品</h3><button class="cta glass" id="clear">显示全部作品</button></div>
 </section>
 </main>
-<footer><div class="wrap"><a class="brand" href="#top"><img src="assets/ovo.svg" width="28" height="28" alt="">白榆Mochi</a>
-<span>© 2026 白榆Mochi</span><div><a href="https://github.com/fsy1sfas" target="_blank" rel="noopener noreferrer">GitHub <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a>
-<a href="https://space.bilibili.com/1155663824" target="_blank" rel="noopener noreferrer">哔哩哔哩 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a>
-<a href="#about">关于我</a></div></div></footer>
-<dialog aria-labelledby="modal-title" id="modal">
-<div class="paper"><button type="button" class="close" aria-label="关闭" autofocus><svg class="i ico-close" aria-hidden="true"><use href="#i-close"/></svg></button><div class="body"></div></div>
-</dialog>
-</body></html>
+<footer class="wrap"><span>© 2026 白榆Mochi</span><div><a href="https://github.com/fsy1sfas" rel="noopener noreferrer" target="_blank">GitHub <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a><a href="https://space.bilibili.com/1155663824" target="_blank" rel="noopener noreferrer">哔哩哔哩 <svg class="i ico-out" aria-hidden="true"><use href="#i-out"/></svg></a><a href="#home" aria-label="回到顶部"><svg class="i ico-up" aria-hidden="true"><use href="#i-up"/></svg></a></div></footer>
+<dialog id="modal" aria-labelledby="modal-title"><div class="sheet"><button class="close round" aria-label="关闭" autofocus><svg class="i ico-close" aria-hidden="true"><use href="#i-close"/></svg></button><div class="body"></div></div></dialog>
+</body>
+</html>
