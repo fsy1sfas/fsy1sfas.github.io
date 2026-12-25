@@ -69,13 +69,13 @@ document.addEventListener('click',e=>{
  route()
 });
 function present(d){
- const primary=d.url?link(d.url,'在线使用','out','btn'):'';
+ const primary=d.url?link(d.url,d.id==='petri'?'接手最后一只':'在线使用',d.id==='petri'?'play':'out','btn'):'';
  const dl=d.assets.map((a,i)=>{
-  const label=d.id==='mint'?'离线包':d.id==='globe'?'Windows 版':i===1?'免安装 ZIP':'下载 '+a.name.split('.').pop().toUpperCase();
+  const label=d.id==='mint'?'离线包':(d.id==='globe'||d.id==='petri')?'Windows 版':i===1?'免安装 ZIP':'下载 '+a.name.split('.').pop().toUpperCase();
   return link(a.url,label+' · '+a.size,'dl',i===0&&!primary?'btn':'quiet')
  }).join('');
  const pic='<img src="'+assets(d.shot+'.webp')+'" alt="'+d.name+' 界面">';
- const preview=d.id==='dogsc'?'<video controls playsinline muted preload="metadata" poster="'+assets('poster.jpg')+'" aria-label="DogSC Beta 1 运镜演示"><source src="'+assets('dogsc.mp4')+'" type="video/mp4"></video>':pic;
+ const preview=d.id==='petri'?'<video controls muted playsinline preload="none" poster="'+assets('petri.webp')+'" aria-label="PETRI 实机演示"><source src="'+assets('petri.mp4')+'" type="video/mp4"></video>':d.id==='dogsc'?'<video controls playsinline muted preload="metadata" poster="'+assets('poster.jpg')+'" aria-label="DogSC Beta 1 运镜演示"><source src="'+assets('dogsc.mp4')+'" type="video/mp4"></video>':pic;
  return '<h2 id="modal-title">'+d.name+'</h2><div class="tiny">'+d.subtitle+' · '+d.version+'</div>'+
  '<div class="shot">'+preview+'</div><p>'+d.more+'</p><div class="actions">'+primary+dl+'</div><p class="minor">'+d.note+'</p>'+
  '<div class="links">'+link(d.source,'项目源码')+link(d.release,'发布说明')+d.extra.map(a=>link(a[1],a[0])).join('')+'</div>'+

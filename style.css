@@ -223,3 +223,5 @@ dialog[data-page=light]{width:min(92vw,480px)}
 footer #motion{min-height:40px;white-space:nowrap;color:inherit;font:inherit}
 footer #motion:hover{color:var(--blue)}
 @media(max-width:485px){footer.wrap{flex-direction:column-reverse;gap:10px;padding-block:14px 28px}footer.wrap div{width:100%;justify-content:space-between;gap:6px}footer.wrap>span{opacity:.8}}
+
+.petri{--up:#1b5960;--low:#04101b;--halo:#087a8540}.appicon.petri img{position:relative;width:100%;height:100%;border-radius:inherit}
