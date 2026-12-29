@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><meta name="description" content="拖动同机位画面，对照沐尘100双线拉力 20 号车的翼子板、轮圈和车身细节。"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>20 号奥迪 A3 · 同机位对照</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#101315;color:#eeeeec;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,1280px);margin:20px auto 28px}header,footer,.row,nav,.group{display:flex;align-items:center;gap:12px}
+header,.row,footer{justify-content:space-between}header{border-bottom:1px solid #30373b;padding:0 0 16px;margin-bottom:14px}
+.plate{display:flex;align-items:center;gap:16px}.no{font:bold italic 36px/1 Arial;letter-spacing:-2px;background:#dc3b22;padding:6px 17px 6px 12px;transform:skew(-10deg);color:#fff}
+h1,h2,p{margin:0}h1{font-size:25px;letter-spacing:.7px}h2{font-size:19px}
+.sub,.stamp{color:#a5b0b6;font-size:13px}.stamp{font:600 14px/1.5 Arial;letter-spacing:2px;text-align:right}
+nav{flex-wrap:wrap;margin:13px 0 14px;gap:6px}nav button{padding:7px 11px}button{border:1px solid #384149;padding:8px 14px;color:#d5dcdf;border-radius:5px;background:#191f23;cursor:pointer;font:600 14px/1.4 system-ui,"Microsoft YaHei",sans-serif}
+button:hover{background:#30373b}button:focus-visible,.stage:focus-within{outline:2px solid #ff9067;outline-offset:2px}
+button[aria-pressed="true"]{background:#f6f1e9;color:#14191c;border-color:#f6f1e9}button[role=tab][aria-selected=true]{border-color:#f45133;color:white;background:#b8321c}
+.stage{position:relative;isolation:isolate;overflow:hidden;border-radius:6px;aspect-ratio:16/9;background:#080b0e;--cut:54%;user-select:none}
+.stage img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;pointer-events:none}
+.stage #old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#grip{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:white;transform:translateX(-1px);box-shadow:0 0 5px #0008}
+#grip::after{content:'‹　›';white-space:nowrap;font:700 18px Arial;text-align:center;line-height:38px;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:41px;height:41px;background:#f4f6f7;border-radius:50%;color:#161b1d;box-shadow:0 2px 7px #0007}
+.tag{position:absolute;top:3%;left:2%;padding:5px 12px;color:white;background:#121719e8;border-left:4px solid #cbd1d6;border-radius:2px;font:700 14px/1.4 system-ui,"Microsoft YaHei",sans-serif}
+#newtag{left:auto;right:2%;background:#b9331ceb;border-left-color:#ff9f76}
+input{position:absolute;margin:0;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}#grip[hidden]{display:none}
+.row{margin:14px 0 10px}.group{gap:5px}#desc{font-size:15px;color:#cdd4d6;max-width:860px;line-height:1.75}
+footer{border-top:1px solid #30373b;padding-top:10px;margin-top:16px;color:#97a3a9;font-size:13px}
+@media(min-width:1000px){main{max-width:min(94%,max(875px,calc((100vh - 338px) * 1.78)))}}
+@media(max-width:760px){main{margin-top:13px}h1{font-size:19px}.stamp{display:none}header{padding-bottom:10px}.plate{gap:12px}.no{font-size:26px;padding:5px 11px 5px 8px}.sub{font-size:12px}nav{flex-wrap:wrap;gap:5px;justify-content:flex-start}button{white-space:nowrap;font-size:12px;padding:7px 9px}.row{align-items:flex-start;flex-direction:column;gap:8px}#desc{font-size:14px}.tag{font-size:11px;padding:4px 7px}footer{display:grid;gap:3px;font-size:12px}footer span{display:block}#grip::after{width:32px;height:32px;font-size:14px;line-height:30px}}
+.back{display:inline-flex;align-items:center;gap:7px;font:600 14px system-ui,"Microsoft YaHei",sans-serif;color:#ffe7de;border:1px solid #82412d;border-radius:6px;padding:8px 13px;text-decoration:none;background:#40251e}
+.back:hover{background:#733720;color:white}.stamp{margin-left:auto}.stage img{background:#222a30}.stage:focus-within{outline-offset:3px}
+@media(max-width:610px){header{gap:6px}.back{font-size:12px;white-space:nowrap;padding:7px 9px}h1{font-size:17px}.plate{gap:9px}.sub{font-size:11px}.no{font-size:20px;padding:5px 8px}.tag{font-size:10px}.group{flex-wrap:wrap}}
+@media(max-width:360px){h1{font-size:15px}.back{font-size:11px;padding:6px}.plate{gap:7px}}
+</style>
+<main>
+<header><div class="plate"><div class="no">20</div><div><h1>奥迪 A3 · 车身修订</h1><div class="sub">沐尘 100　/　双线拉力</div></div></div><div class="stamp">SPORTBACK　/　20<br>2.3.0　→　2.3.1</div><a class="back" href="../#muchen100">← 返回下载</a></header>
+<nav aria-label="选择机位" role="tablist"></nav>
+<div class="stage" id="stage">
+<img id="new" alt="2.3 版"><img id="old" alt="2.2 版">
+<div id="grip"></div><div class="tag" id="oldtag">修改前 · 2.2</div><div class="tag" id="newtag">修改后 · 2.3</div>
+<input type="range" min="0" max="100" value="54" aria-label="拖动分界线，调整旧版占比" id="cut" step=".1"></div>
+<div class="row"><h2 id="name" aria-live="polite"></h2><div class="group" aria-label="对照方式">
+<button id="onlyold">只看旧版</button><button id="split">拖动对照</button><button id="onlynew">只看新版</button></div></div>
+<p id="desc"></p>
+<footer><span id="note"></span><span>拖动画面比较相同位置，按左右方向键切换机位。</span></footer>
+</main>
+<script>
+const set=[{"trailing":true,"test":false,"label":"前轮后缘","title":"轮眉到车门","line":"旧版排风口下方叠着碳纤维护板和黑色拉花。新版让白色外板顺着轮拱落到侧裙，保留上方两条排风槽。","a":"views/01-a-54c90b5af2.webp","b":"views/01-b-100e121880.webp"},{"trailing":true,"test":false,"label":"正侧面","title":"排风槽与车门缝","line":"两条开口的边缘直接回折进轮舱。顺着门缝向下看，白色侧裙的外缘连续过渡到轮眉下端。","a":"views/02-a-3f7e5e6353.webp","b":"views/02-b-5070404068.webp"},{"trailing":true,"test":false,"label":"侧裙接头","title":"挡泥板与内衬","line":"挡泥板移到轮舱内侧，原来垂在侧裙下方的方形固定座已经移除。黄色三角标记指向弯曲的举升点护片。","a":"views/03-a-3a87754bff.webp","b":"views/03-b-8c2034f27a.webp"},{"trailing":true,"test":false,"label":"另一侧","title":"右前轮后缘","line":"另一侧的翼子板也使用相同的白色外板和窄开口。内衬保留深色。","a":"views/04-a-a7c9ab7a75.webp","b":"views/04-b-87a913131a.webp"},{"label":"前翼子板","title":"灯角到轮眉","line":"看大灯右上角的白漆。旧版高光在这里打了个弯，机盖旁还有一条多余的黑缝。新版机盖缝在开口处转向，下方的保险杠接缝一直连到轮眉。","a":"views/05-a-ba2dc17ae1.webp","b":"views/05-b-7797ace8e2.webp","test":false},{"label":"背光侧","title":"另一侧的反射","line":"车身背光时，机场建筑倒映在翼子板上。比较大灯外边缘到轮拱之间的反射走向。","a":"views/06-a-c552c05463.webp","b":"views/06-b-2f31bbba55.webp","test":false},{"label":"左前","title":"前脸与轮拱","line":"四环横跨格栅上沿。交错的网孔、灯内的透镜和导光片都有厚度，两侧红色风道向内收窄，露出深处的冷却网。","a":"views/07-a-39fec46c2e.webp","b":"views/07-b-2c5bde76cf.webp","test":false},{"label":"车头","title":"进气格栅与灯组","line":"对照中网横向开口和大灯内侧的折角。旧版机盖下的两条短槽已移除，进气开口的外框跟随灯角收拢。","a":"views/08-a-d70cc725a0.webp","b":"views/08-b-bff9ad9033.webp","test":false},{"label":"侧面","title":"车顶、侧窗与轮圈","line":"前后轮中心位置不变。新的车顶弧线落向后窗，后轮拱内侧收回了外露的防滚架，深色直辐轮圈露出制动器。","a":"views/09-a-02bfa5e55b.webp","b":"views/09-b-c11a8f827a.webp","test":false},{"label":"右后","title":"尾灯转角和尾翼","line":"观察分段灯腔从掀背门延续到后侧围的转折，以及尾翼端板的开孔和连接处。","a":"views/10-a-d6577ca6ed.webp","b":"views/10-b-eb960c74f7.webp","test":false},{"label":"车尾","title":"尾门与扩散器","line":"沿尾窗下方看四环、尾门分缝和灯组。三层翼片通过支架固定在车顶后部，中央尾管加了带孔隔热圈。","a":"views/11-a-21bb3faee6.webp","b":"views/11-b-ace50bd91e.webp","test":false},{"label":"俯视","title":"机盖与车顶进气口","line":"机盖百叶的开口和叶片分别建模。按 F7 进入游戏里的机械检查后，可以单独打开机盖。","a":"views/12-a-5015c75f79.webp","b":"views/12-b-547d4eeac3.webp","test":false},{"label":"横向反光条","title":"检查局部内凹","line":"反射条发生折返，说明表面的朝向在很短的距离内多次改变。新版前灯外侧和车身侧面采用同一个截面，条纹平顺地延伸到轮眉。","a":"views/13-a-7852ff8159.webp","b":"views/13-b-3d6264897b.webp","test":true},{"label":"纵向反光条","title":"检查前后过渡","line":"这组条纹沿另一个方向投射。观察机盖边缘下方的转角，以及贯穿两块车身覆盖件的反射。","a":"views/14-a-4c800c9aae.webp","b":"views/14-b-7ea036e61e.webp","test":true}];
+const el=id=>document.getElementById(id),nav=document.querySelector('nav'),slider=el('cut');
+let active=0,mid=54;
+function update(val){
+ const v=Math.min(100,Math.max(0,Number(val)));
+ slider.value=v;el('stage').style.setProperty('--cut',v+'%');
+ el('oldtag').hidden=v<23;el('newtag').hidden=v>77;el('grip').hidden=v===0||v===100;
+ [v===100,v!==0&&v!==100,v===0].forEach((value,i)=>document.querySelectorAll('.group button')[i].setAttribute('aria-pressed',value));
+ if(v>4&&v<96)mid=v
+}
+function view(i){
+ i=(i+set.length)%set.length;active=i;
+ const p=set[i];
+ const a=p.trailing?'2.3.0':'2.2.0', b=p.test?'2.3.0':'2.3.1';
+ el('oldtag').textContent='修改前 · '+a;el('newtag').textContent='修改后 · '+b;
+ el('old').alt=a+' 版';el('new').alt=b+' 版';
+ document.querySelector('.stamp').innerHTML='SPORTBACK　/　20<br>'+a+'　→　'+b;
+ el('new').src=p.b;el('old').src=p.a;
+ el('name').textContent=p.title;el('desc').textContent=p.line;
+ el('stage').style.aspectRatio=p.test?'1160 / 750':'16 / 9';
+ el('note').textContent=p.test?'反光条检查 · 使用导出的车身网格，以黑白条纹替换车漆和贴花。':'Godot 实机截图 · 北线机场直道 · 相同机位、天气和画质';
+ for(const [j,b] of [...nav.children].entries()){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1}
+ nav.children[i].scrollIntoView({block:'nearest',inline:'nearest'})
+}
+set.forEach((p,i)=>{let b=document.createElement('button');b.textContent=p.label;b.setAttribute('role','tab');b.onclick=()=>view(i);nav.appendChild(b)});
+slider.oninput=e=>update(e.target.value);el('onlynew').onclick=()=>update(0);el('onlyold').onclick=()=>update(100);el('split').onclick=()=>update(mid);
+document.addEventListener('keydown',e=>{if(e.target===slider)return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();view(active+(e.key==='ArrowRight'?1:-1));nav.children[active].focus({preventScroll:true})}});
+view(0);update(54)
+</script></html>

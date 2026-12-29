@@ -69,18 +69,22 @@ document.addEventListener('click',e=>{
  route()
 });
 function present(d){
- const primary=d.pan?link(d.pan,'百度网盘下载','dl','btn'):d.url?link(d.url,d.id==='petri'?'接手最后一只':'在线使用',d.id==='petri'?'play':'out','btn'):'';
+ const rally=d.id==='muchen100';
+ const primary=rally?'':d.pan?link(d.pan,'百度网盘下载','dl','btn'):d.url?link(d.url,d.id==='petri'?'接手最后一只':'在线使用',d.id==='petri'?'play':'out','btn'):'';
  const dl=d.assets.map((a,i)=>{
-  const label=d.id==='muchen100'?'EXE 直下':d.id==='mint'?'离线包':(d.id==='globe'||d.id==='petri')?'Windows 版':i===1?'免安装 ZIP':'下载 '+a.name.split('.').pop().toUpperCase();
+  const label=rally?'下载 EXE':d.id==='mint'?'离线包':(d.id==='globe'||d.id==='petri')?'Windows 版':i===1?'免安装 ZIP':'下载 '+a.name.split('.').pop().toUpperCase();
   return link(a.url,label+' · '+a.size,'dl',i===0&&!primary?'btn':'quiet')
  }).join('');
- const pic='<img src="'+assets(d.shot+'.webp')+'" alt="'+d.name+' 界面">';
- const preview=d.id==='petri'?'<video controls muted playsinline preload="none" poster="'+assets('petri.webp')+'" aria-label="PETRI 实机演示"><source src="'+assets('petri.mp4')+'" type="video/mp4"></video>':d.id==='dogsc'?'<video controls playsinline muted preload="metadata" poster="'+assets('poster.jpg')+'" aria-label="DogSC Beta 1 运镜演示"><source src="'+assets('dogsc.mp4')+'" type="video/mp4"></video>':pic;
+ const sourcePic=assets(d.shot+'.webp')+(d.imageVersion?'?v='+d.imageVersion:'');
+ const pic='<img src="'+sourcePic+'" alt="'+(rally?'2.3.1 版 20 号奥迪在机场发车':d.name+' 界面')+'">';
+ const photoLink=rally?'<a class="race-compare" href="'+d.compare+'" target="_blank" rel="noopener noreferrer" aria-label="查看 14 组新旧车身同机位对照">'+pic+'<span>14 组实机对照 '+ic('out')+'</span></a>':pic;
+ const archive=rally?link(d.pan,'百度网盘 · 旧版 2.2.0','dl','quiet'):'';
+ const preview=d.id==='petri'?'<video controls muted playsinline preload="none" poster="'+assets('petri.webp')+'" aria-label="PETRI 实机演示"><source src="'+assets('petri.mp4')+'" type="video/mp4"></video>':d.id==='dogsc'?'<video controls playsinline muted preload="metadata" poster="'+assets('poster.jpg')+'" aria-label="DogSC Beta 1 运镜演示"><source src="'+assets('dogsc.mp4')+'" type="video/mp4"></video>':photoLink;
  return '<h2 id="modal-title">'+d.name+'</h2><div class="tiny">'+d.subtitle+' · '+d.version+'</div>'+
- '<div class="shot">'+preview+'</div><p>'+d.more+'</p><div class="actions">'+primary+dl+'</div><p class="minor">'+d.note+'</p>'+
+ '<div class="shot">'+preview+'</div><p>'+d.more+'</p><div class="actions">'+primary+dl+archive+'</div><p class="minor">'+d.note+'</p>'+
  '<div class="links">'+link(d.source,'项目源码')+link(d.release,'发布说明')+d.extra.map(a=>link(a[1],a[0])).join('')+'</div>'+
  (d.id==='dogsc'?'<details><summary>查看 Beta 2 编辑器</summary><div class="shot">'+pic+'</div></details>':'')+
- '<details><summary>文件校验 · SHA-256</summary>'+d.assets.map(a=>'<p class="minor">'+a.name+'</p><code>'+a.sha+'</code><button class="copy">'+ic('copy')+'复制校验值</button>').join('')+'</details>';
+ '<details><summary>'+(rally?'2.3.1 文件校验':'文件校验')+' · SHA-256</summary>'+d.assets.map(a=>'<p class="minor">'+a.name+'</p><code>'+a.sha+'</code><button class="copy">'+ic('copy')+'复制校验值</button>').join('')+'</details>';
 }
 function renderAbout(){
  content.innerHTML='<div class="about-art"></div><h2 id="modal-title">白榆Mochi</h2><p>我用 AI 做软件和游戏，也会把开发过程剪成视频。</p><p>录教程时，怎么让镜头跟着鼠标走？画出来的角色，走起路来为什么一跳一跳的？为了弄明白这些问题，我做了这里的几个工具。</p><div class="links">'+link('https://github.com/fsy1sfas','我的 GitHub','gh')+link('https://space.bilibili.com/1155663824','我的哔哩哔哩','bili')+'</div><div class="film">如果小狗不在了，它还会去车站吗？<div class="links">'+link('https://www.bilibili.com/video/BV1bTUfzpEfM/','看我的短片《雨巷站》')+'</div></div>';
