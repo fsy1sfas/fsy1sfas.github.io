@@ -69,9 +69,9 @@ document.addEventListener('click',e=>{
  route()
 });
 function present(d){
- const primary=d.url?link(d.url,d.id==='petri'?'接手最后一只':'在线使用',d.id==='petri'?'play':'out','btn'):'';
+ const primary=d.pan?link(d.pan,'百度网盘下载','dl','btn'):d.url?link(d.url,d.id==='petri'?'接手最后一只':'在线使用',d.id==='petri'?'play':'out','btn'):'';
  const dl=d.assets.map((a,i)=>{
-  const label=d.id==='mint'?'离线包':(d.id==='globe'||d.id==='petri')?'Windows 版':i===1?'免安装 ZIP':'下载 '+a.name.split('.').pop().toUpperCase();
+  const label=d.id==='muchen100'?'EXE 直下':d.id==='mint'?'离线包':(d.id==='globe'||d.id==='petri')?'Windows 版':i===1?'免安装 ZIP':'下载 '+a.name.split('.').pop().toUpperCase();
   return link(a.url,label+' · '+a.size,'dl',i===0&&!primary?'btn':'quiet')
  }).join('');
  const pic='<img src="'+assets(d.shot+'.webp')+'" alt="'+d.name+' 界面">';

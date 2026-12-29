@@ -225,3 +225,14 @@ footer #motion:hover{color:var(--blue)}
 @media(max-width:485px){footer.wrap{flex-direction:column-reverse;gap:10px;padding-block:14px 28px}footer.wrap div{width:100%;justify-content:space-between;gap:6px}footer.wrap>span{opacity:.8}}
 
 .petri{--up:#1b5960;--low:#04101b;--halo:#087a8540}.appicon.petri img{position:relative;width:100%;height:100%;border-radius:inherit}
+
+/* Twin Routes keeps both downloads on the card as well as in the details. */
+.appicon.muchen{--up:#211d1c;--low:#0a1017;--halo:#c2571736}
+.appicon.muchen img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.work[data-id="muchen100"] .routes-download{display:flex;align-items:center;gap:13px;white-space:nowrap}
+.work[data-id="muchen100"] .routes-download .open{min-height:44px}
+.work[data-id="muchen100"] .routes-download .open:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.work[data-id="muchen100"] .bottom{gap:6px;flex-wrap:wrap}
+.work[data-id="muchen100"] .bottom span{white-space:nowrap}
+@media(max-width:1050px){.work[data-id="muchen100"] .routes-download{gap:9px}}
+@media(max-width:360px){.work[data-id="muchen100"] .bottom span{font-size:11px}.work[data-id="muchen100"] .open{font-size:12px}}
