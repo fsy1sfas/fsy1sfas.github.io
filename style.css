@@ -237,7 +237,7 @@ footer #motion:hover{color:var(--blue)}
 @media(max-width:1050px){.work[data-id="muchen100"] .routes-download{gap:9px}}
 @media(max-width:360px){.work[data-id="muchen100"] .bottom span{font-size:11px}.work[data-id="muchen100"] .open{font-size:12px}}
 
-/* The executable follows the current release. The network drive retains an older build. */
+/* Game downloads */
 .work[data-id="muchen100"] .routes-download{gap:11px}
 .work[data-id="muchen100"] .routes-download a:first-child{color:var(--blue);font-weight:680}
 .work[data-id="muchen100"] .routes-download a:last-child{color:var(--soft);font-size:12px}
@@ -250,3 +250,12 @@ footer #motion:hover{color:var(--blue)}
 .race-compare:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
 dialog[data-page="muchen100"] .actions{gap:7px 17px}
 @media(max-width:400px){.work[data-id="muchen100"] .routes-download{gap:8px}.work[data-id="muchen100"] .routes-download a{font-size:12px}.race-compare span{font-size:12px;bottom:8px;right:8px}}
+
+.work[data-id="muchen100"] .routes-download{width:100%;display:flex;align-items:center;justify-content:space-around;gap:5px;flex-wrap:wrap;padding:5px 0}
+.work[data-id="muchen100"] .routes-download a.open{font-size:13px;font-weight:650;justify-content:center;flex:1 0 auto;gap:4px;min-height:44px;color:var(--blue)}
+.work[data-id="muchen100"] .routes-download a.open+.open{box-shadow:inset 1px 0 0 color-mix(in srgb,currentColor 15%,transparent)}
+.work[data-id="muchen100"] .routes-download .i{width:14px;height:14px}
+dialog[data-page="muchen100"] .actions a.btn{display:flex;align-items:center;justify-content:center;flex:1 1 200px;min-height:46px}
+dialog[data-page="muchen100"] .actions{display:flex;flex-wrap:wrap;gap:10px}
+dialog[data-page="muchen100"] .actions .quiet{display:flex;align-items:center;gap:6px;padding:6px 0}
+@media(max-width:355px){.work[data-id="muchen100"] .routes-download a.open{font-size:12px}.work[data-id="muchen100"] .routes-download .i{width:12px;height:12px}}
