@@ -83,7 +83,7 @@ function present(d){
  return '<h2 id="modal-title">'+d.name+'</h2><div class="tiny">'+d.subtitle+' · '+d.version+'</div>'+
  '<div class="shot">'+preview+'</div><p>'+d.more+'</p><div class="actions">'+primary+dl+archive+'</div><p class="minor">'+d.note+'</p>'+
  '<div class="links">'+link(d.source,'项目源码')+link(d.release,'发布说明')+d.extra.map(a=>link(a[1],a[0])).join('')+'</div>'+
- (d.id==='dogsc'?'<details><summary>查看 Beta 2 编辑器</summary><div class="shot">'+pic+'</div></details>':'')+
+ (d.id==='dogsc'?'<details><summary>查看 '+d.version+' 编辑器</summary><div class="shot">'+pic+'</div></details>':'')+
  '<details><summary>'+(rally?'2.3.1 文件校验':'文件校验')+' · SHA-256</summary>'+d.assets.map(a=>'<p class="minor">'+a.name+'</p><code>'+a.sha+'</code><button class="copy">'+ic('copy')+'复制校验值</button>').join('')+'</details>';
 }
 function renderAbout(){
